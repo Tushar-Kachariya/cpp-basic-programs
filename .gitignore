@@ -1,0 +1,10 @@
+# Ignore executable files
+*.exe
+
+# Ignore object files
+*.o
+*.out
+
+# Ignore build folders
+build/
+bin/
